@@ -1,0 +1,11 @@
+# Gradle
+/.gradle/
+/build/
+
+# IntelliJ
+/.idea/
+/out/
+*.iml
+
+# Outros
+.DS_Store
